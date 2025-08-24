@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mölle Planering</title>
+</head>
+<body>
+    <h1>Möllebadets Planering</h1>
+    <p>Här är planeringen för imorgon:</p>
+    <ul>
+        <li class="no-marker"><strong>Imorgon</strong> börjar vi med att mötas vid tumba centrum kl 08:11-08:20.</li>
+        <li class="no-marker"><strong>Sedan</strong> tar vi bussen 725 till Uttran, den går kl 08:35.</li>
+        <li class="no-marker"><strong>Därefter är vi klara!</strong></li>
+    </ul>
+
+    <div class="ruta">
+        <p>Glöm inte att ta med badkläder, handduk och matsäck!</p>
+    </div>
+
+    <button id="robuxBtn">Vinn Gratis Robux</button>
+    <button id="molleBtn">Vart Ligger Möllebadet?</button>
+
+    <script>
+        const robuxBtn = document.getElementById('robuxBtn');
+        const molleBtn = document.getElementById('molleBtn');
+        robuxBtn.addEventListener('click', () => {
+            const parent = robuxBtn.parentNode;
+            // Toggle position every time it's clicked
+            if (robuxBtn.nextElementSibling === molleBtn) {
+                parent.insertBefore(robuxBtn, molleBtn.nextSibling);
+            } else {
+                parent.insertBefore(robuxBtn, molleBtn);
+            }
+        });
+    </script>
+
+    <script>
+        const molleBtn2 = document.getElementById('molleBtn');
+        molleBtn2.addEventListener('click', () => {
+            window.location.href = 'https://www.google.com/maps/place/M%C3%B6llebadet/@59.2029033,17.6477873,15z/data=!4m6!3m5!1s0x465f7e8f4b2c5b1d:0x8e4c6f4c6f4c6f4c!8m2!3d59.2029033!4d17.6562873!16s%2Fg%2F11c52_9y5y';
+        });
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            background-color: bisque;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            font-size: 2em;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 1.2em;
+        }
+        li {
+            margin-bottom: 10px;
+            text-align: center;
+            font-size: 1em;
+        }
+        strong {
+            color: #e74c3c;
+            text-align: center;
+        }
+        p {
+            text-align: center;
+            font-size: 1em;
+        }
+        .no-marker {
+            list-style-type: none;
+        }
+        .ruta {
+            border: 2px solid #3498db;
+            padding: 15px;
+            margin-top: 20px;
+            background-color: #ecf0f1;
+            text-align: center;
+            font-size: 1em;
+        }
+        button {
+            display: block;
+            width: 90%;
+            max-width: 300px;
+            margin: 20px auto;
+            padding: 12px 0;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            box-sizing: border-box;
+        }
+        @media (max-width: 600px) {
+            body {
+                margin: 8px;
+                max-width: 100vw;
+            }
+            h1 {
+                font-size: 1.3em;
+            }
+            ul {
+                padding-left: 0.8em;
+            }
+            .ruta {
+                padding: 10px;
+                font-size: 0.95em;
+            }
+            button {
+                width: 98%;
+                font-size: 1em;
+                padding: 10px 0;
+            }
+            li, p {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</body>
+</html>
